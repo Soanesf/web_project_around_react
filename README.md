@@ -1,16 +1,54 @@
-# React + Vite
+# Tripleten web_project_around_react
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido durante o curso de Desenvolvimento Web da TripleTen, com o objetivo de praticar a criação de interfaces utilizando React.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O Around The U.S. apresenta um perfil de usuário e uma galeria de cartões com imagens de diferentes lugares. Nesta etapa, o projeto foi migrado para React e organizado em componentes reutilizáveis.
 
-## React Compiler
+## ✨ Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Estruturação da página utilizando componentes React.
+- Separação da interface em componentes reutilizáveis.
+- Renderização de cartões a partir de uma lista de dados.
+- Exibição de pop-ups para edição de perfil, alteração de avatar e criação de cartões.
+- Exibição de imagens em um pop-up com legenda.
+- Pop-up de confirmação para exclusão de cartões.
+- Fechar pop-ups pelo botão de fechar.
+- Abertura de pop-ups utilizando eventos e gerenciamento de estado com `useState`.
 
-## Expanding the ESLint configuration
+## Tecnologias utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- GitHub
+- Fetch API e Promises
+- Figma (design)
+- ES6
+
+## O que pratiquei
+
+Durante o desenvolvimento deste projeto, pratiquei:
+
+- Componentização com React.
+- Criação e exportação de componentes.
+- Importação e reutilização de componentes.
+- Passagem de dados e funções por meio de `props`.
+- Renderização de listas com `map()`.
+- Utilização da propriedade `key`.
+- Gerenciamento de estado com o hook `useState`.
+- Manipulação de eventos com `onClick`.
+- Organização e reutilização de estilos CSS.
+- Trabalho com arrays e objetos.
+- Metodologia BEM para organização das classes.
+- Seleção e manipulação de elementos do DOM.
+- Criação e utilização de funções.
+- Eventos de clique.
+
+## 👩‍💻 Sobre o projeto
+
+Este projeto faz parte do meu processo de aprendizagem em desenvolvimento web e foi desenvolvido para praticar conceitos fundamentais para a transição de JavaScript tradicional para React. O desenvolvimento está sendo realizado por etapas, com foco na compreensão da estrutura dos componentes, na organização do código e na construção de interfaces interativas.
+
+## Autora
+
+**Soane** — https://github.com/Soanesf
