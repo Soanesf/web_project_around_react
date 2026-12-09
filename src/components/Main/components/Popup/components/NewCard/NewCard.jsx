@@ -14,7 +14,7 @@ export default function NewCard() {
           maxLength="30"
           minLength="1"
           name="card-name"
-          placeholder="Title"
+          placeholder="Título"
           required
           type="text"
         />
@@ -26,7 +26,7 @@ export default function NewCard() {
           className="popup__input popup__input_type_url"
           id="card-link"
           name="link"
-          placeholder="Image link"
+          placeholder="Link da imagem"
           required
           type="url"
         />

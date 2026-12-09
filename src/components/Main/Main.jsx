@@ -26,8 +26,6 @@ const cards = [
   },
 ]
 
-console.log(cards)
-
 
 function Main() {
   const [popup, setPopup] = useState(null)
